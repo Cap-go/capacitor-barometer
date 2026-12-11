@@ -1,0 +1,20 @@
+{
+  "selfRepo": "Cap-go/capacitor-barometer",
+  "selfPlugin": "@capgo/capacitor-barometer",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-device-info",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-device-info",
+      "role": "subset",
+      "sharedScope": [
+        "Onboard barometer / atmospheric pressure sensor reading (hPa)"
+      ],
+      "outOfScope": [
+        "CPU, memory, GPU, storage, thermal state, battery, and other device telemetry"
+      ],
+      "lastReviewedPeerSha": "b3ddab4c6751232247ab5dcb3ba2fd602361271d",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}
